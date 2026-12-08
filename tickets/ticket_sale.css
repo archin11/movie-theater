@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+}
+ .card button{
+    background: linear-gradient(90deg, #ff4500, #ff8c00);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 18px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    display: inline-flex;
+    align-items: center;
+} 
+.card button::before {
+    content: "✦";
+    margin-right: 5px;
+    font-size: 20px;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #650808;
+    color: white;
+}
+
+.card-container {
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    border: 2px solid #eeeeee;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #650808;
+    color: white;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin: 10px 0;
+    min-height: 50px;
+}
+
+.card p {
+    font-size: 14px;
+    margin: 10px 0;
+    flex-grow: 1;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .card-container {
+        padding: 15px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .card h3 {
+        font-size: 16px;
+        min-height: auto;
+    }
+
+    .card p {
+        font-size: 13px;
+    }
+}

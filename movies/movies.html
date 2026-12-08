@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="movies.css">
+
+    <script src="../index.js" defer></script>
+    <script src="../theme.js" defer></script>
+
+    <title>CMTIA: Movies</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html"><img src="../images/logo.png" alt="Logo" class="navbar-logo"></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item me-3">
+                        <button class="btn btn-outline-light" id="toggle-btn"></button>
+                    </li>
+
+                    <li class="nav-item me-3">
+                        <a href="../auth/auth.html">
+                            <button type="button" class="btn btn-danger login-btn">Login</button>
+                        </a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle pages-btn" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Pages
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="../index.html">Home</a></li>
+                            <li><a class="dropdown-item" href="#">Movies</a></li>
+                            <li><a class="dropdown-item" href="../tickets/ticket_sale.html">Tickets</a></li>
+                            <li><a class="dropdown-item" href="../top/top.html">Popular</a></li>
+                            <li><a class="dropdown-item" href="../cafepage/cafe.html">Cafe</a></li>
+                            <li><a class="dropdown-item" href="../about/about.html">About Us</a></li>
+                            <li><a class="dropdown-item" href="../feedback/feedback.html">Feedbacks</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="da-big-text">
+        <p>🎬 Our movie collection</p>
+    </div>
+
+    <div class="container mt-5 mb-5">
+        <div class="row row-cols-1 row-cols-md-3 g-4 movie-row"></div>
+    </div>
+
+    <div id="progress-bar"></div>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="../movies/movies.html">Movies</a></li>
+                        <li><a href="../tickets/ticket_sale.html">Tickets</a></li>
+                        <li><a href="../top/top.html">Popular</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5>More</h5>
+
+                    <ul class="list-unstyled">
+                        <li><a href="../cafepage/cafe.html">Cafe</a></li>
+                        <li><a href="../about/about.html">About Us</a></li>
+                        <li><a href="../feedback/feedback.html">Feedbacks</a></li>
+                        <li><a href="../auth/auth.html">Login</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>About</h5>
+                    <p>This website was made by Danial Myrzatayev, Archin Munjal and Dmitriy Belyaikin</p>
+                </div>
+            </div>
+
+            <hr class="my-3">
+
+            <p class="text-center mb-0">&copy; 2025 Coolest Theater. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="movies.js"></script>
+    <script src="../script.js"></script>
+</body>
+</html>

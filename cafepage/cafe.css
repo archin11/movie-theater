@@ -1,0 +1,263 @@
+/* Center all main content */
+.hero {
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero h2 {
+    color: #e74c3c;
+}
+
+.hero .tagline {
+    color: #ddd;
+}
+
+.intro {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.cafe-info {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.cafe-info h3 {
+    color: #e74c3c;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.category-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.category-nav a {
+    color: #fff;
+    background: #1e1e1e;
+    padding: 8px 14px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.category-nav a:hover {
+    background: #2a2a2a;
+}
+
+/* All sections now use Bootstrap grid system - no custom grid needed */
+
+/* Additional Bootstrap spacing utilities for better layout */
+.container-fluid {
+    padding-left: 15px;
+    padding-right: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Center all menu sections */
+.menu-section {
+    text-align: center;
+}
+
+.menu-section .row {
+    justify-content: center;
+}
+
+/* Ensure consistent card heights */
+.menu-card, .offer-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-card .price, .offer-card .price {
+    margin-top: auto;
+}
+
+.menu-card {
+    background: #1e1e1e;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-card h3, .menu-card h4 {
+    margin-bottom: 8px;
+}
+
+.menu-card .price {
+    display: inline-block;
+    margin-top: 12px;
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.section-title {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.menu-card img, .offer-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.menu-card:hover, .offer-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 22px rgba(231, 76, 60, 0.35);
+    background: linear-gradient(135deg, rgba(231,76,60,0.15), rgba(255,255,255,0.05));
+}
+
+/* Offers now use Bootstrap grid system */
+
+.offer-card {
+    background: #1e1e1e;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+}
+
+.offers {
+    text-align: center;
+}
+
+.offers .note {
+    text-align: center;
+    color: #bbb;
+}
+
+.footer-spaced {
+    position: static;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Task 1: Responsive Typography */
+/* Base typography styles */
+.hero h2 {
+    font-size: 24px; /* Mobile base size */
+}
+
+.hero .tagline {
+    font-size: 14px; /* Mobile base size */
+}
+
+.section-title {
+    font-size: 20px; /* Mobile base size */
+}
+
+.menu-card h4 {
+    font-size: 16px; /* Mobile base size */
+}
+
+.menu-card p {
+    font-size: 12px; /* Mobile base size */
+}
+
+.offer-card h4 {
+    font-size: 16px; /* Mobile base size */
+}
+
+.offer-card p {
+    font-size: 12px; /* Mobile base size */
+}
+
+/* Tablet typography */
+@media (min-width: 768px) {
+    .hero h2 {
+        font-size: 28px; /* Medium size for tablet */
+    }
+    
+    .hero .tagline {
+        font-size: 16px; /* Medium size for tablet */
+    }
+    
+    .section-title {
+        font-size: 24px; /* Medium size for tablet */
+    }
+    
+    .menu-card h4 {
+        font-size: 18px; /* Medium size for tablet */
+    }
+    
+    .menu-card p {
+        font-size: 14px; /* Medium size for tablet */
+    }
+    
+    .offer-card h4 {
+        font-size: 18px; /* Medium size for tablet */
+    }
+    
+    .offer-card p {
+        font-size: 14px; /* Medium size for tablet */
+    }
+}
+
+/* Desktop typography */
+@media (min-width: 992px) {
+    .hero h2 {
+        font-size: 32px; /* Large size for desktop */
+    }
+    
+    .hero .tagline {
+        font-size: 18px; /* Large size for desktop */
+    }
+    
+    .section-title {
+        font-size: 28px; /* Large size for desktop */
+    }
+    
+    .menu-card h4 {
+        font-size: 20px; /* Large size for desktop */
+    }
+    
+    .menu-card p {
+        font-size: 16px; /* Large size for desktop */
+    }
+    
+    .offer-card h4 {
+        font-size: 20px; /* Large size for desktop */
+    }
+    
+    .offer-card p {
+        font-size: 16px; /* Large size for desktop */
+    }
+}
+
+#progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 5px;
+    background: linear-gradient(to right, #8a0000, #5e0d0d); 
+    width: 0%;
+    z-index: 1000;
+    transition: width 0.3s ease;
+}

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="feedbacks.css">
+    <link rel="stylesheet" href="../search-styles.css">
+    <link rel="stylesheet" href="../movies.css">
+
+    <script src="../script.js"></script>
+    <script src="feedbacks.js" defer></script>
+    <script src="../index.js" defer></script>
+    <script src="../theme.js" defer></script>
+
+    <title>CMTIA: Feedbacks</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html"><img src="../images/logo.png" alt="Logo" class="navbar-logo"></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item me-3">
+                        <button class="btn btn-outline-light" id="toggle-btn"></button>
+                    </li>
+
+                    <li class="nav-item me-3">
+                        <a href="../auth/auth.html">
+                            <button type="button" class="btn btn-danger login-btn">Login</button>
+                        </a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle pages-btn" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Pages
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="../index.html">Home</a></li>
+                            <li><a class="dropdown-item" href="../movies/movies.html">Movies</a></li>
+                            <li><a class="dropdown-item" href="../tickets/ticket_sale.html">Tickets</a></li>
+                            <li><a class="dropdown-item" href="../top/top.html">Popular</a></li>
+                            <li><a class="dropdown-item" href="../cafepage/cafe.html">Cafe</a></li>
+                            <li><a class="dropdown-item" href="../about/about.html">About Us</a></li>
+                            <li><a class="dropdown-item" href="#">Feedbacks</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="popupForm" class="popup-overlay">
+        <div class="popup-content">
+            <span class="close-btn" id="closeBtn">&times;</span>
+            <h3>Subscribe to Our Newsletter</h3>
+            <p>Get the latest movie updates, special offers, and exclusive content!</p>
+            <form id="subscriptionForm">
+                <div class="form-group">
+                    <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <select id="preferences" name="preferences">
+                        <option value="">Select your movie preferences</option>
+                        <option value="action">Action</option>
+                        <option value="comedy">Comedy</option>
+                        <option value="drama">Drama</option>
+                        <option value="horror">Horror</option>
+                        <option value="sci-fi">Sci-Fi</option>
+                        <option value="all">All Genres</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="newsletter" name="newsletter" checked>
+                        I want to receive weekly movie updates
+                    </label>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="offers" name="offers" checked>
+                        I want to receive special offers and discounts
+                    </label>
+                </div>
+                <button type="submit" class="btn-submit">Subscribe Now</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="container mt-5">
+        <h1 class="text-center">Feedbacks</h1>
+        <p class="text-center">Here you can read reviews from our visitors. Click on a review title to expand or collapse the details.</p>
+
+        <div class="accordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button">
+                        Great Movie Experience! - David, October 2024
+                    </button>
+                </h2>
+                <div class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        The theater was clean, the seats were comfortable, and the sound system was top-notch. I watched the latest blockbuster and had a fantastic time. Highly recommend!
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button">
+                        Excellent Service - Aidana, September 2025
+                    </button>
+                </h2>
+                <div class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        The staff was friendly and helpful. The cafe had a great selection of snacks. The only minor issue was the line at the ticket counter, but overall, a great visit.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button">
+                        Family-Friendly Atmosphere - Putin, August 2025
+                    </button>
+                </h2>
+                <div class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        Brought my kids to see an animated movie, and they loved it. The theater is well-maintained, and the prices are reasonable. We'll be back soon!
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <button id="loadMoreBtn" class="btn btn-danger btn-lg">Load more feedbacks</button>
+            <button id="addReviewBtn" class="btn btn-primary btn-lg ms-2">Leave a feedback</button>
+        </div>
+    </div>
+
+    <div class="modal fade" id="reviewModal" tabindex="-1" aria-labelledby="reviewModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content custom-modal">
+                <div class="modal-header custom-modal-header">
+                    <h5 class="modal-title" id="reviewModalLabel">Leave your feedback</h5>
+                    <button type="button" class="btn-close custom-close-btn" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body custom-modal-body">
+                    <form id="reviewForm">
+                        <div class="mb-3">
+                            <label for="reviewName" class="form-label custom-label">Your name</label>
+                            <input type="text" class="form-control custom-input" id="reviewName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="reviewText" class="form-label custom-label">Your feedback</label>
+                            <textarea class="form-control custom-input" id="reviewText" rows="3" required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label custom-label">Rating (1-5)</label>
+                            <div class="star-rating-container">
+                                <div class="star-rating" id="starRating">
+                                    <span class="star" data-rating="1">★</span>
+                                    <span class="star" data-rating="2">★</span>
+                                    <span class="star" data-rating="3">★</span>
+                                    <span class="star" data-rating="4">★</span>
+                                    <span class="star" data-rating="5">★</span>
+                                </div>
+                                <div class="rating-text" id="ratingText">Click to rate</div>
+                                <input type="hidden" name="rating" id="ratingInput" value="5">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary custom-submit-btn">
+                            <span>Send feedback</span>
+                            <div class="spinner"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="stats-section">
+        <p >Users Visited: <span id="user-counter">100000</span></p>
+    </div>
+
+    <div id="progress-bar"></div>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="../movies/movies.html">Movies</a></li>
+                        <li><a href="../tickets/ticket_sale.html">Tickets</a></li>
+                        <li><a href="../top/top.html">Popular</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5>More</h5>
+
+                    <ul class="list-unstyled">
+                        <li><a href="../cafepage/cafe.html">Cafe</a></li>
+                        <li><a href="../about/about.html">About Us</a></li>
+                        <li><a href="../feedback/feedback.html">Feedbacks</a></li>
+                        <li><a href="../auth/auth.html">Login</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>About</h5>
+                    <p>This website was made by Danial Myrzatayev, Archin Munjal and Dmitriy Belyaikin</p>
+                </div>
+            </div>
+
+            <hr class="my-3">
+
+            <p class="text-center mb-0">&copy; 2025 Coolest Theater. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const dropdownToggle = document.getElementById('navbarDropdown');
+            const dropdownMenu = document.querySelector('.dropdown-menu');
+
+
+            dropdownToggle.addEventListener('click', function () {
+            dropdownMenu.classList.toggle('show');
+            });
+        });
+    </script>
+    <script src="../script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../script.js"></script>
+
+
+</body>
+</html>
